@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Citizen Dashboard</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+        <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+        <link rel="stylesheet" href="dashboard.css">
+    </head>
+
+    <body>
+        <div class="sidebar">
+            <h2>SCT</h2>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="register.html">Register Complaint</a>
+            <a href="track.html">Track Complaint</a>
+            <a href="feedback.html">Feedback</a>
+            <a href="login.html" onclick="logout()"> Logout</a>
+        </div>
+        <div class="main">
+            <div class="topbar">
+                <h1>Citizen Dashboard</h1>
+                <p id="date"></p>
+            </div>
+            <div class="welcome">
+                <h2>Welcome 👋</h2>
+                <p>Register and monitor your civic complaints quickly and easily.</p>
+            </div>
+
+            <div class="cards">
+                <div class="card">
+                    <i class="fa-solid fa-file-circle-plus"></i>
+                    <h3>Register Complaint</h3>
+                    <p>Create a new complaint.</p>
+                    <a href="register.html"><button> Open</button></a>
+                </div>
+                <div class="card">
+                    <i class="fa-solid fa-list-check"></i>
+                    <h3>Track Complaint</h3>
+                    <p>View complaint progress.</p>
+                    <a href="track.html"><button>Track</button></a>
+                </div>
+                <div class="card">
+                    <i class="fa-solid fa-star"></i>
+                    <h3>Feedback</h3>
+                    <p>Rate completed work.</p>
+                    <a href="feedback.html"> <button>Give Feedback</button></a>
+                </div>
+            </div>
+            <div class="notice">
+                <h3>Latest Notice</h3> 
+                <p>Please provide accurate complaint details to help officers resolve issues faster.</p>
+            </div>
+        </div>
+        <script src="dashboard.js"></script>
+    </body>
+</html>

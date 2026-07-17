@@ -1,0 +1,42 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Outfit",sans-serif;
+}
+body{
+    background:#eef3f9;
+    padding:40px;
+}
+h1{
+    text-align:center;
+    margin-bottom:40px;
+    color:#1565c0;
+}
+#complaintList{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+    gap:25px;
+}
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 10px 20px rgba(0,0,0,.08);
+}
+.card h2{
+    color:#1565c0;
+    margin-bottom:15px;
+}
+.card p{
+    margin-bottom:10px;
+    line-height:1.6;
+}
+.status{
+    display:inline-block;
+    padding:8px 15px;
+    border-radius:20px;
+    background:#1565c0;
+    color:white;
+    margin-top:10px;
+}

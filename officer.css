@@ -1,0 +1,61 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Outfit",sans-serif;
+    }
+body{
+    background:#eef3f9;
+    padding:40px;
+}
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:30px;
+}
+header h1{
+    color:#1565c0;
+}
+header a{
+    text-decoration:none;
+    background:#1565c0;
+    color:white;
+    padding:12px 20px;
+    border-radius:8px;
+}
+#complaintContainer{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:25px;
+}
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 10px 20px rgba(0,0,0,.08);
+}
+.card h2{
+    margin-bottom:15px;
+    color:#1565c0;
+}
+.card p{
+    margin-bottom:10px;
+    line-height:1.6;
+}
+    select{
+    width:100%;
+    padding:12px;
+    margin-top:15px;
+    border-radius:8px;
+}
+button{
+    width:100%;
+    margin-top:15px;
+    padding:12px;
+    background:#1565c0;
+    border:none;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+}
